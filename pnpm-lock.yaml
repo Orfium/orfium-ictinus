@@ -3728,8 +3728,12 @@ packages:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
 
-  flow-parser@0.270.0:
-    resolution: {integrity: sha512-WjU6NZjaENlHjiO6eGyfAbuk0OC5XkKoN+XCY2g1nDDW230smGGxI9Ltp0qJdj0+ae2MrO1fwwn3vOupv9R+Xw==}
+  flow-estree@0.346.0:
+    resolution: {integrity: sha512-N8JA91oKiEYz73t+kHtDHMYvHjHJXQDrl6PEItAmc1ejujzEGiWSV8KE4QDFt/HVp6aehCdngR7Ctmx5OhKp6g==}
+    engines: {node: '>=18'}
+
+  flow-parser@0.346.0:
+    resolution: {integrity: sha512-rKC1hda4ovqMg0Fcw8eEd3W69eZVnZdOMeJooJekxgiC8Bf7S99nkESzaLXjLk8sjDnIRWTdVqZ0dGVnlC9+UA==}
     engines: {node: '>=0.4.0'}
 
   for-each@0.3.5:
@@ -8896,7 +8900,11 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  flow-parser@0.270.0: {}
+  flow-estree@0.346.0: {}
+
+  flow-parser@0.346.0:
+    dependencies:
+      flow-estree: 0.346.0
 
   for-each@0.3.5:
     dependencies:
@@ -9188,7 +9196,7 @@ snapshots:
       '@babel/preset-flow': 7.27.1(@babel/core@7.29.7(supports-color@5.5.0))
       '@babel/preset-typescript': 7.27.1(@babel/core@7.29.7(supports-color@5.5.0))(supports-color@5.5.0)
       '@babel/register': 7.27.1(@babel/core@7.29.7(supports-color@5.5.0))
-      flow-parser: 0.270.0
+      flow-parser: 0.346.0
       graceful-fs: 4.2.11
       micromatch: 4.0.8
       neo-async: 2.6.2
