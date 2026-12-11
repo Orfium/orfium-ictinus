@@ -1,5 +1,12 @@
 # @orfium/ictinus
 
+## 5.49.1
+
+### Patch Changes
+
+- 1a1d6a2: remove unused react-highlight-words
+- 893bc0d: remove unused styled components
+
 ## 5.49.0
 
 ### Minor Changes
