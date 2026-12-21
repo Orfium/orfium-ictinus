@@ -143,7 +143,7 @@ jobs:
       - name: Set up S3-Cloudfront
         if: steps.check-stack-state.outputs.create_or_update_stack == '1'
         id: cloudfront-app-setup
-        uses: aws-actions/aws-cloudformation-github-deploy@81e3b03d2266bcb76c4bcc37a7d71d9cb67838bb #v2.2.0
+        uses: aws-actions/aws-cloudformation-github-deploy@1d685da2b68ca2573123a1dbdf23755b7d6fc9a4 #v2.5.0
         with:
           name: ${{ steps.config.outputs.stackname }}
           role-arn: ${{ steps.config.outputs.cfn_role }}
